@@ -64,7 +64,7 @@ jobs:
           from_step: 0
           to_step: 1
 
-      # This is required to establish a related history for branches
+      # This is required to establish a related history for the branches
       # after being created from the template repository.
       - name: Initialize repository
         run: ./.github/script/initialize-repository.sh --dry-run=false
